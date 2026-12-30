@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Timetable</title>
+    <style>
+
+        body{
+            font-family:Arial,sans-serif;
+            background-color:#f1f5f3;
+            margin:0;
+            padding:20 px;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+        }
+        h2{
+            color:#110101;
+            margin-bottom:20px;
+        }
+        table{
+            width:1000px;
+            max-width:1000px;
+            border-collapse:collapse;
+            background-color:#f8f4f4;
+            box-shadow:0 4px 8px rgba(20,20,20,0.1);
+            table-layout:fixed;
+        }
+        th,td{
+            border:1px solid black;
+            padding:25px 25px;
+            text-align:center;
+        }
+        th{
+            background-color:#0056b3;
+            color:white;
+            font-weight:bold;
+            width:100px;
+        }
+        .shortbreak{
+            font-weight:bold;
+            background-color:#f3ef14;
+        }
+        .lunch{
+            font-weight:bold;
+            background-color:#f3ef14;
+        }
+        .day-col{
+            font-weight:bold;
+            background-color:#c5dbf7;
+        }
+        .oop{
+            background-color:#54b661;
+        }
+        .uid{
+            background-color:#0056b3;
+        }
+        .dm{
+            background-color:#8a39aa;
+        }
+        .mp{
+            background-color:#5994ca;
+        }
+        .mps{
+            background-color:#be1711
+
+        }
+        .gogi{
+            background-color:#f1f5f3;
+        }
+        .la{
+            background-color:#dba42d;
+        }
+    </style>
+</head>
+<body>
+    <h2>Weekly schedule</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Day/Time</th>
+                <th>8:55 - 9:45</th>
+                <th>9:45 - 10:35</th>
+                <th>10:35 - 10:45</th>
+                <th>10:45 - 11:35</th>
+                <th>11:35 - 12:25</th>
+                <th>12:25 - 1:15</th>
+                <th>1:15 - 2:05</th>
+                <th>2:10 - 3:00</th>
+                <th>3:00 - 3:10</th>
+                <th>3:10 - 4:00</th>
+                <th>4:00 - 4:50</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="day-col">Monday</td>
+                <td colspan="2" class="oop">Object Oriented programming lab</td>
+                <td rowspan="5" class="shortbreak" >S<br>H<br>O<br>R<br>T<br><br> B<br>R<br>E<br>A<br>K</td>
+                <td class="uid">User-Interface Design</td>
+                <td style="color:#be1711">Counselling</td>
+                <td class="la">Linear algebra</td>
+                <td rowspan="5" class="lunch">L<br>U<br>N<br>C<br>H<br><br>B<br>R<br>E<br>A<br>K</td>
+                <td class="mps">Manufacturing processes</td>
+                <td rowspan="5" class="shortbreak">S<br>H<br>O<br>R<br>T<br><br> B<br>R<br>E<br>A<br>K</td>
+                <td colspan="2" class ="mps"> Manufacturing processes </td>
+            </tr>
+            <tr>
+                <td class="day-col">Tuesday</td>
+                <td colspan="2"class="uid">User Interface Design lab</td>
+                <td colspan="2" claSS="dm">Discrete Mathematics lab</td>
+                <td>Library</td>
+                <td>Library</td>
+                <td colspan="2">Sports</td>
+            </tr>
+            <tr>
+                <td class="day-col">Wednesday</td>
+                <td class="mp">Modern physics</td>
+                <td class="dm">Discrete Mathematics</td>
+                <td>Glimpses of Glorious India</td>
+                <td class="la">Linear Algebra</td>
+                <td>Counselling</td>
+                <td class="oop">Object Oriented Programming</td>
+                <td colspan="2">Sports</td>
+            </tr>
+            <tr>
+                <td class="day-col">Thursday</td>
+                <td class="gogi">Glimpses of Glorious India</td>
+                <td class="dm">Discrete Mathematics </td>
+                <td class="uid">User Interface Design</td>
+                <td class="oop">Object Oriented Programming</td>
+                <td class="mp">Modern physics</td>
+                <td class="la">Linear Algebra LAB</td>
+                <td class="la">Linear Algebra LAB</td>
+                <td>Library</td>
+            </tr>
+            <tr>
+                <td claSS="day-col">Friday</td>
+                <td class="la">Linear Algebra</td>
+                <td>Glimpses of Glorious India</td>
+                <td class="mp">Modern physics</td>
+                <td class="oop">Object Oriented Programming</td>
+                <td class="dm">Discrete Mathematics</td>
+                <td>Library</td>
+                <td colspan="2">Sports</td>
+            </tr>
+
+    </table>
+</body>
+</html>
